@@ -1,0 +1,10 @@
+version: '3.9'
+
+services:
+
+  website:
+    build: .
+    container_name: durai-tax
+    ports:
+      - "80:80"
+    restart: always
